@@ -1,0 +1,1 @@
+Framework choice, other technologies, explanations of why chosen
